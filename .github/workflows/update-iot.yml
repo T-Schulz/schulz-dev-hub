@@ -2,8 +2,8 @@
 
 name: Dortmund IoT Sync
 on:
-  schedule:
-    - cron: '*/15 * * * *' # Läuft alle 15 Minuten vollautomatisch
+  # aus # schedule:
+  # aus #  - cron: '*/15 * * * *' # Läuft alle 15 Minuten vollautomatisch
   workflow_dispatch: # Erlaubt manuelles Starten per Klick
 
 permissions:
